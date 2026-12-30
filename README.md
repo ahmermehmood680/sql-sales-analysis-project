@@ -82,17 +82,14 @@ Data Analyst | SQL | Data Engineering Enthusiast
 
 ## 📬 Contact Information
 
-📧 **Email:** ahmermehmood7007@gmail.com 
+📧 **Email:** ahmermehmood680@gmail.com 
 📱 **Mobile:** +92-333-440-8596
 
 💼 **LinkedIn:**  
-https://www.linkedin.com/in/ahmermehmood7007/
+https://www.linkedin.com/in/ahmermehmood680
 
 🧑‍💻 **GitHub:**  
-https://github.com/ahmermehmood7007  
-
-📊 **Kaggle:**  
-https://www.kaggle.com/your-kaggle-username  
+https://github.com/ahmermehmood680
 
 ---
 
